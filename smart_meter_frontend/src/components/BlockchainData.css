@@ -1,0 +1,85 @@
+/* 🌟 Global Styles */
+body {
+    background: #f4f7fe;
+    color: #333;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s ease-in-out;
+}
+
+/* 🔹 Main Container */
+.blockchain-container {
+    padding: 20px;
+}
+
+/* 📊 Side-by-Side Layout */
+.blockchain-grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 20px;
+}
+
+/* 🔥 Card Styling (Increased Width) */
+.blockchain-card {
+    flex: 1; /* Ensures both cards take equal width */
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease-in-out;
+    backdrop-filter: blur(10px);
+    padding: 20px;
+}
+
+.blockchain-card:hover {
+    box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.15);
+    transform: translateY(-3px);
+}
+
+/* 🏷 Card Header */
+.blockchain-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0, 123, 255, 0.1);
+    padding: 12px 20px;
+    border-radius: 12px 12px 0 0;
+}
+
+/* 🔘 Refresh Button */
+.btn-refresh {
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: all 0.3s ease-in-out;
+    border: none;
+}
+
+.btn-refresh:hover {
+    background: linear-gradient(135deg, #0056b3, #004494);
+    box-shadow: 0px 4px 12px rgba(0, 91, 187, 0.4);
+    transform: scale(1.05);
+}
+
+/* ✅ Blockchain Card Items */
+.blockchain-item {
+    margin-top: 15px;
+    border-radius: 10px;
+    background: rgba(240, 248, 255, 0.6);
+    padding: 15px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease-in-out;
+}
+
+.blockchain-item:hover {
+    background: rgba(240, 248, 255, 0.85);
+    transform: scale(1.02);
+}
+
+/* 📱 Responsive: Stacked Layout for Mobile */
+@media (max-width: 768px) {
+    .blockchain-grid {
+        flex-direction: column;
+    }
+}
